@@ -42,3 +42,8 @@ package-lock.json
 **/*.bun
 # Intlayer
 .intlayer
+
+.env
+.env.*
+!.env.template
+dist

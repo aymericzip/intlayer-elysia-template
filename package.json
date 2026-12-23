@@ -1,20 +1,22 @@
 {
   "name": "app",
   "version": "1.0.50",
+  "private": true,
+  "type": "module",
   "scripts": {
-    "dev": "intlayer build && bun run --watch src/index.ts",
     "build": "intlayer build",
-    "start": "bun run src/index.ts",
-    "i18n:fill": "intlayer fill",
-    "i18n:test": "intlayer test"
+    "dev": "bun --watch ./src/index.ts",
+    "start": "bun ./src/index.ts",
+    "test": "bun test"
   },
   "dependencies": {
-    "elysia": "latest",
-    "elysia-intlayer": "9.4.0",
-    "intlayer": "9.4.0-canary.0"
+    "elysia": "1.4.34",
+    "elysia-intlayer": "canary",
+    "intlayer": "canary"
   },
   "devDependencies": {
-    "bun-types": "latest"
-  },
-  "module": "src/index.js"
+    "@types/bun": "1.5.0",
+    "@types/node": "^26",
+    "typescript": "7.1.2"
+  }
 }
