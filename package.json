@@ -11,8 +11,8 @@
   },
   "dependencies": {
     "elysia": "1.4.34",
-    "elysia-intlayer": "^10.0.0-canary.0",
-    "intlayer": "^10.0.0-canary.0"
+    "elysia-intlayer": "canary",
+    "intlayer": "canary"
   },
   "devDependencies": {
     "@types/bun": "1.5.0",
