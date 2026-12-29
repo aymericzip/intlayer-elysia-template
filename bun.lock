@@ -6,8 +6,8 @@
       "name": "app",
       "dependencies": {
         "elysia": "1.4.34",
-        "elysia-intlayer": "canary",
-        "intlayer": "canary",
+        "elysia-intlayer": "latest",
+        "intlayer": "latest",
       },
       "devDependencies": {
         "@types/bun": "1.5.0",
@@ -107,23 +107,23 @@
 
     "@esbuild/win32-x64": ["@esbuild/win32-x64@0.28.2", "", { "os": "win32", "cpu": "x64" }, "sha512-5ebpxr3nWMzrL/rnUI755Jkuee0bHL/Gq0WTF9lvcpv73wAp5eu8MfBUgWK9bhWvZjj7yX8etf/8tI8Ney695g=="],
 
-    "@intlayer/api": ["@intlayer/api@10.0.0-canary.1", "", { "dependencies": { "@intlayer/backend-contract": "10.0.0-canary.1", "@intlayer/config": "10.0.0-canary.1", "@intlayer/types": "10.0.0-canary.1", "defu": "6.1.7" } }, "sha512-tC4uRPYpSv5Jz3LsaOX2EUCI5nmrUgosLKaVpwz1zuWSPdLjanXvF75EjDRSkNwgDtO/5NeYt1DySfyAJe0UuQ=="],
+    "@intlayer/api": ["@intlayer/api@10.0.0", "", { "dependencies": { "@intlayer/backend-contract": "10.0.0", "@intlayer/config": "10.0.0", "@intlayer/types": "10.0.0" } }, "sha512-tM4ptgjkXltYW7cvH26KCBSrv5kI8E5g0rYZ7v99yqjE8kQ0xQYaK7uGio8ec7ihS/Mi3HSvTrCr4SBHRC5GeQ=="],
 
-    "@intlayer/babel": ["@intlayer/babel@10.0.0-canary.1", "", { "dependencies": { "@babel/core": "8.1.9", "@babel/generator": "8.1.9", "@babel/parser": "8.1.9", "@babel/plugin-syntax-jsx": "8.1.5", "@babel/traverse": "8.1.8", "@babel/types": "8.1.8", "@intlayer/config": "10.0.0-canary.1", "@intlayer/core": "10.0.0-canary.1", "@intlayer/engine": "10.0.0-canary.1", "@intlayer/entry": "10.0.0-canary.1", "@intlayer/types": "10.0.0-canary.1", "magic-string": "1.5.3" }, "peerDependencies": { "@intlayer/svelte-compiler": "10.0.0-canary.1", "@intlayer/vue-compiler": "10.0.0-canary.1" }, "optionalPeers": ["@intlayer/svelte-compiler", "@intlayer/vue-compiler"] }, "sha512-fNfz4FQxNTT1uNNeCCZshan16TCHC3com1O00qSifVqak1ZBMzyCuesJ4siM7YeAczCCnJEr69iIEoYxmB1T+w=="],
+    "@intlayer/babel": ["@intlayer/babel@10.0.0", "", { "dependencies": { "@babel/core": "8.1.9", "@babel/generator": "8.1.9", "@babel/parser": "8.1.9", "@babel/plugin-syntax-jsx": "8.1.5", "@babel/traverse": "8.1.8", "@babel/types": "8.1.8", "@intlayer/config": "10.0.0", "@intlayer/core": "10.0.0", "@intlayer/engine": "10.0.0", "@intlayer/entry": "10.0.0", "@intlayer/types": "10.0.0", "magic-string": "1.5.3" }, "peerDependencies": { "@intlayer/svelte-compiler": "10.0.0", "@intlayer/vue-compiler": "10.0.0" }, "optionalPeers": ["@intlayer/svelte-compiler", "@intlayer/vue-compiler"] }, "sha512-F9Zo0gHpkED6KwNnrZlba34Z7r4eshWMvqVRe2KdEvPbCS2GZl0oUAyVdRiNYszM4264NE0kNf/NusW/fmVbcA=="],
 
-    "@intlayer/backend-contract": ["@intlayer/backend-contract@10.0.0-canary.1", "", { "dependencies": { "@intlayer/types": "10.0.0-canary.1" }, "peerDependencies": { "zod": "^4.0.0" }, "optionalPeers": ["zod"] }, "sha512-+0KfdRLDCEr0wB0FNzXdRQtZGmQyRt+LBnp8GYLsBr/a0a/q4EoJ75U0T6R/+DtQGxfP9tZRn8sB3R5Q7XsLFg=="],
+    "@intlayer/backend-contract": ["@intlayer/backend-contract@10.0.0", "", { "dependencies": { "@intlayer/types": "10.0.0" }, "peerDependencies": { "zod": "^4.0.0" }, "optionalPeers": ["zod"] }, "sha512-RiPW0Kzf6pkJp9/QSn0jNVxypPBUxxweBHKrBt6xJOj9yrHyCaSJW6t6p/8hLrI8CrkcuUrlBI/zMIIElC7nQg=="],
 
-    "@intlayer/cli": ["@intlayer/cli@10.0.0-canary.1", "", { "dependencies": { "@clack/prompts": "1.9.0", "@intlayer/api": "10.0.0-canary.1", "@intlayer/babel": "10.0.0-canary.1", "@intlayer/config": "10.0.0-canary.1", "@intlayer/core": "10.0.0-canary.1", "@intlayer/engine": "10.0.0-canary.1", "@intlayer/entry": "10.0.0-canary.1", "@intlayer/types": "10.0.0-canary.1", "commander": "15.1.0", "enquirer": "2.4.1", "eventsource": "5.1.7", "fast-glob": "3.3.3" }, "peerDependencies": { "@intlayer/ai": "10.0.0-canary.1", "@intlayer/db": "10.0.0-canary.1" }, "optionalPeers": ["@intlayer/ai", "@intlayer/db"], "bin": { "intlayer": "dist/cjs/script.cjs" } }, "sha512-hm/9UR46qvR5Ut1UHrNL+s7K+U78HXWADirFaYUIbWElR/O8P7PRJHHK6ocx+rtPkrLl0OcwECtm9qy4UR7Znw=="],
+    "@intlayer/cli": ["@intlayer/cli@10.0.0", "", { "dependencies": { "@clack/prompts": "1.9.0", "@intlayer/api": "10.0.0", "@intlayer/babel": "10.0.0", "@intlayer/config": "10.0.0", "@intlayer/core": "10.0.0", "@intlayer/engine": "10.0.0", "@intlayer/entry": "10.0.0", "@intlayer/types": "10.0.0", "commander": "15.1.0", "enquirer": "2.4.1", "eventsource": "5.1.7", "fast-glob": "3.3.3" }, "peerDependencies": { "@intlayer/ai": "10.0.0", "@intlayer/db": "10.0.0" }, "optionalPeers": ["@intlayer/ai", "@intlayer/db"], "bin": { "intlayer": "dist/cjs/script.cjs" } }, "sha512-WfZjsRMoy5KQlHF76mIglwMK45MjPpw26ym+9IWN0pqUQERs+g0hbdqCVOzOyal0DdLTUoSYAteJ1TmeV5aEhw=="],
 
-    "@intlayer/config": ["@intlayer/config@10.0.0-canary.1", "", { "dependencies": { "@intlayer/types": "10.0.0-canary.1", "defu": "6.1.7", "dotenv": "18.0.10", "esbuild": "0.28.2", "json5": "2.2.3", "zod": "4.6.7" } }, "sha512-oUzl+edjTG3uR3jMk34AU5vHT4GCYvpjZW6AgevcY1qqrG3mDsLzg8hrKzhd5uqDKo1YrXrgdAnMRIa/YdhOoA=="],
+    "@intlayer/config": ["@intlayer/config@10.0.0", "", { "dependencies": { "@intlayer/types": "10.0.0", "dotenv": "18.0.10", "esbuild": "0.28.2", "json5": "2.2.3", "zod": "4.6.7" } }, "sha512-KkYEgxDlRvRvkj2fr24cJUdgcGKNmu22aLAihG7vZXS1d8OdK8J34nV23llM4jZZADJlDRFo465hShEO0dGqcg=="],
 
-    "@intlayer/core": ["@intlayer/core@10.0.0-canary.1", "", { "dependencies": { "@intlayer/api": "10.0.0-canary.1", "@intlayer/config": "10.0.0-canary.1", "@intlayer/entry": "10.0.0-canary.1", "@intlayer/types": "10.0.0-canary.1", "defu": "6.1.7" } }, "sha512-zwrGS/ot0giW/SnvcS3xdppA4BLpz8Evb4/uL043GJx/ZObUWbWQEKxJJjj7uFGpFhbxfkkPgfl/0fN+wCzWAg=="],
+    "@intlayer/core": ["@intlayer/core@10.0.0", "", { "dependencies": { "@intlayer/api": "10.0.0", "@intlayer/config": "10.0.0", "@intlayer/entry": "10.0.0", "@intlayer/types": "10.0.0" } }, "sha512-5nW/dZZOYWIYiUVzSRNcHGVxvpzi6LsuNja4LQp6/5ZkWzHHfDMkUc1iMtmgV4uBNJ6ZVW4CiYN5dg3hR2Tj0A=="],
 
-    "@intlayer/engine": ["@intlayer/engine@10.0.0-canary.1", "", { "dependencies": { "@intlayer/api": "10.0.0-canary.1", "@intlayer/config": "10.0.0-canary.1", "@intlayer/core": "10.0.0-canary.1", "@intlayer/entry": "10.0.0-canary.1", "@intlayer/types": "10.0.0-canary.1", "@parcel/watcher": "2.6.0", "defu": "6.1.7", "fast-glob": "3.3.3", "recast": "0.24.4", "simple-git": "4.3.0" }, "peerDependencies": { "@intlayer/babel": "10.0.0-canary.1" }, "optionalPeers": ["@intlayer/babel"] }, "sha512-wjJZPiBDj3Umdr0yM8ZeYemsgRuukjqUB5l1iKjnsoUbkr7Y8/od6SLOxjb3/I4zV+Nmlq204oglbPwxtT3KSQ=="],
+    "@intlayer/engine": ["@intlayer/engine@10.0.0", "", { "dependencies": { "@intlayer/api": "10.0.0", "@intlayer/config": "10.0.0", "@intlayer/core": "10.0.0", "@intlayer/entry": "10.0.0", "@intlayer/types": "10.0.0", "@parcel/watcher": "2.6.0", "fast-glob": "3.3.3", "recast": "0.24.4", "simple-git": "4.3.0" }, "peerDependencies": { "@intlayer/babel": "10.0.0" }, "optionalPeers": ["@intlayer/babel"] }, "sha512-fULYKlXxCNRiLjrIdU4qkI7qWROSgAjk6254Z1BMkMMthPC5tDPjZ51MaWQ4UiLix2t6QSwvj7aFmRMGqOCOUA=="],
 
-    "@intlayer/entry": ["@intlayer/entry@10.0.0-canary.1", "", { "dependencies": { "@intlayer/backend-contract": "10.0.0-canary.1", "@intlayer/config": "10.0.0-canary.1", "@intlayer/types": "10.0.0-canary.1" } }, "sha512-T6g4sivxjVuTf/v5/ZqUBothj9jacJqesamiG3g1Mu/izy5WvEx1GGPQhW5PqyCjbsmtsfZoAVivPoJsB7OR4g=="],
+    "@intlayer/entry": ["@intlayer/entry@10.0.0", "", { "dependencies": { "@intlayer/backend-contract": "10.0.0", "@intlayer/config": "10.0.0", "@intlayer/types": "10.0.0" } }, "sha512-9/8C8nzPTmsiuHNgjTXTHZqzI2IATB1SsxXtP6zvkZEMzwrOHUeJgFlFK1dqSXsZPnT40FTF6Z7RaMJ9hicr0Q=="],
 
-    "@intlayer/types": ["@intlayer/types@10.0.0-canary.1", "", { "peerDependencies": { "@ai-sdk/alibaba": "*", "@ai-sdk/amazon-bedrock": "*", "@ai-sdk/anthropic": "*", "@ai-sdk/deepseek": "*", "@ai-sdk/fireworks": "*", "@ai-sdk/google": "*", "@ai-sdk/google-vertex": "*", "@ai-sdk/groq": "*", "@ai-sdk/huggingface": "*", "@ai-sdk/mistral": "*", "@ai-sdk/moonshotai": "*", "@ai-sdk/openai": "*", "@ai-sdk/openai-compatible": "*", "@ai-sdk/togetherai": "*", "@openrouter/ai-sdk-provider": "*" }, "optionalPeers": ["@ai-sdk/alibaba", "@ai-sdk/amazon-bedrock", "@ai-sdk/anthropic", "@ai-sdk/deepseek", "@ai-sdk/fireworks", "@ai-sdk/google", "@ai-sdk/google-vertex", "@ai-sdk/groq", "@ai-sdk/huggingface", "@ai-sdk/mistral", "@ai-sdk/moonshotai", "@ai-sdk/openai", "@ai-sdk/openai-compatible", "@ai-sdk/togetherai", "@openrouter/ai-sdk-provider"] }, "sha512-NxmkP4lImXxQ+1/pvVaObp9AF2LflQLluU9c5s4IPhbQeBVn+C3+1WzJ0nh1svr6BKZ5o1H34/2CH4JWAc/hLA=="],
+    "@intlayer/types": ["@intlayer/types@10.0.0", "", { "peerDependencies": { "@ai-sdk/alibaba": "*", "@ai-sdk/amazon-bedrock": "*", "@ai-sdk/anthropic": "*", "@ai-sdk/deepseek": "*", "@ai-sdk/fireworks": "*", "@ai-sdk/google": "*", "@ai-sdk/google-vertex": "*", "@ai-sdk/groq": "*", "@ai-sdk/huggingface": "*", "@ai-sdk/mistral": "*", "@ai-sdk/moonshotai": "*", "@ai-sdk/openai": "*", "@ai-sdk/openai-compatible": "*", "@ai-sdk/togetherai": "*", "@openrouter/ai-sdk-provider": "*" }, "optionalPeers": ["@ai-sdk/alibaba", "@ai-sdk/amazon-bedrock", "@ai-sdk/anthropic", "@ai-sdk/deepseek", "@ai-sdk/fireworks", "@ai-sdk/google", "@ai-sdk/google-vertex", "@ai-sdk/groq", "@ai-sdk/huggingface", "@ai-sdk/mistral", "@ai-sdk/moonshotai", "@ai-sdk/openai", "@ai-sdk/openai-compatible", "@ai-sdk/togetherai", "@openrouter/ai-sdk-provider"] }, "sha512-ny9tUH93//wTjiRGHIdFHyhyu3dVH+ju6vQj0df07Lv3jkN62orrCVavH6GHmIvHOaXC9cs9UDhKnR7WbYrNog=="],
 
     "@jridgewell/gen-mapping": ["@jridgewell/gen-mapping@0.4.0-beta.0", "", { "dependencies": { "@jridgewell/sourcemap-codec": "^1.6.0-beta.0", "@jridgewell/trace-mapping": "^0.3.24" } }, "sha512-JdGNkbE4GlNPYQhM0L95fBQr7ctLZJ276QXQLTad4t1oSdnnCI3fDq9DW3BqYAWv8Wc3+HS+4Gsii1oPMCfz1w=="],
 
@@ -255,8 +255,6 @@
 
     "debug": ["debug@4.4.3", "", { "dependencies": { "ms": "^2.1.3" }, "peerDependencies": { "supports-color": "*" }, "optionalPeers": ["supports-color"] }, "sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA=="],
 
-    "defu": ["defu@6.1.7", "", {}, "sha512-7z22QmUWiQ/2d0KkdYmANbRUVABpZ9SNYyH5vx6PZ+nE5bcC0l7uFvEfHlyld/HcGBFTL536ClDt3DEcSlEJAQ=="],
-
     "detect-libc": ["detect-libc@2.1.2", "", {}, "sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ=="],
 
     "dotenv": ["dotenv@18.0.10", "", { "bin": { "dotenv": "dist/cli.cjs" } }, "sha512-89FAA1xchzK2mxVWdr5F/0rldwiueXs6zJM86rO66EzekR1iBdiXRthyG+m5GvkJaFH3C2LESzamTkgndmLT2A=="],
@@ -265,7 +263,7 @@
 
     "elysia": ["elysia@1.4.34", "", { "dependencies": { "cookie": "^1.1.1", "exact-mirror": "^0.2.9", "fast-decode-uri-component": "^1.0.1", "memoirist": "^0.4.0" }, "peerDependencies": { "@sinclair/typebox": ">= 0.34.0 < 1", "@types/bun": ">= 1.2.0", "file-type": ">= 20.0.0", "openapi-types": ">= 12.0.0", "typescript": ">= 5.0.0" }, "optionalPeers": ["@types/bun", "typescript"] }, "sha512-Gqh7P/ZN/0edQPAFJhfWfqZGo5Y2mHfTAozxtQMmLv/xHG+kHWxWqsZiN2JLA7DbdGR9f9jgZUL7MxtyBpvvZA=="],
 
-    "elysia-intlayer": ["elysia-intlayer@10.0.0-canary.1", "", { "dependencies": { "@intlayer/config": "10.0.0-canary.1", "@intlayer/core": "10.0.0-canary.1", "@intlayer/engine": "10.0.0-canary.1", "@intlayer/types": "10.0.0-canary.1" }, "peerDependencies": { "elysia": ">=1.0.0" } }, "sha512-j/+Tgsd8yjR3zocpxoxIj0us5GaIwMv1qGIXGbryC8mxXd4nGBFWVctp7c4NhNynPzwuK664GpuajSMM5E9V8w=="],
+    "elysia-intlayer": ["elysia-intlayer@10.0.0", "", { "dependencies": { "@intlayer/config": "10.0.0", "@intlayer/core": "10.0.0", "@intlayer/engine": "10.0.0", "@intlayer/types": "10.0.0" }, "peerDependencies": { "elysia": ">=1.0.0" } }, "sha512-wht/4nOovxWweV0WdA/HbT+YFsm29gU7KrWAn0d0hSBivP4Q56thGn+CRPEqgP5gAgtglBZ87eZj+9gKWY0aiQ=="],
 
     "empathic": ["empathic@2.0.1", "", {}, "sha512-YGRs8knHhKHVShLkFET/rWAU8kmHbOV5LwN938RHI0pljAJ1Gf6SzXsSmRaEzcXTtOOmVqJ5+WtQPL5uigY50Q=="],
 
@@ -309,7 +307,7 @@
 
     "import-meta-resolve": ["import-meta-resolve@4.2.0", "", {}, "sha512-Iqv2fzaTQN28s/FwZAoFq0ZSs/7hMAHJVX+w8PZl3cY19Pxk6jFFalxQoIfW2826i/fDLXv8IiEZRIT0lDuWcg=="],
 
-    "intlayer": ["intlayer@10.0.0-canary.1", "", { "dependencies": { "@intlayer/cli": "10.0.0-canary.1", "@intlayer/config": "10.0.0-canary.1", "@intlayer/core": "10.0.0-canary.1", "@intlayer/types": "10.0.0-canary.1" }, "bin": { "intlayer": "dist/cjs/cli/script.cjs" } }, "sha512-cBfhA0Lehz63Ke48yMhuP7szLgFjvv3hrGZ2yoWvkJacm11+ZkXAIep4jt7NF6TifBi35uzJb7XL+NMEwwej9A=="],
+    "intlayer": ["intlayer@10.0.0", "", { "dependencies": { "@intlayer/cli": "10.0.0", "@intlayer/config": "10.0.0", "@intlayer/core": "10.0.0", "@intlayer/types": "10.0.0" }, "bin": { "intlayer": "dist/cjs/cli/script.cjs" } }, "sha512-b9xR4dZy06s3rLq1VtffUHqYLiqkCdT25CzOHH0KsjpLx0aDzNTofaL3Fvv2MbRD90LDSd2HcPzNnKz06q9Qqg=="],
 
     "is-extglob": ["is-extglob@2.1.1", "", {}, "sha512-SbKbANkN603Vi4jEZv49LeVJMn4yGwsbzZworEoyEiutsN3nJYdbO36zfhGJ6QEDpOZIFkDtnq5JRxmvl3jsoQ=="],
 
